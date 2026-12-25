@@ -71,7 +71,7 @@ def get_session_history(session_id: str) -> BaseChatMessageHistory:
 from langchain_groq import ChatGroq
 from langchain_core.messages import trim_messages
 
-model = ChatGroq(model="llama-3.1-8b-instant", api_key=groq_api_key)
+model = ChatGroq(model="openai/gpt-oss-20b", api_key=groq_api_key)
 chain = prompt | model
 chain = RunnableWithMessageHistory(
     chain,
